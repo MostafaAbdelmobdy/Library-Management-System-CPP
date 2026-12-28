@@ -1,0 +1,11 @@
+build/
+cmake-build-*/
+*.db
+*.sqlite
+*.sqlite3
+*.obj
+*.pdb
+*.ilk
+*.exe
+.vscode/
+.idea/
